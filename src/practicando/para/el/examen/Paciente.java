@@ -112,7 +112,7 @@ public class Paciente {
         return Period.between(fechaNacimiento, LocalDate.now()).getYears();
     }
     
-    public String mostrarDatos()
+    public String mostrarDatos()// usando el metodo de devolver string 
     {
         return "Paciente: " + nombre + " " + apellidoPaterno + " " + apellidoMaterno +
                "\nDocumento: " + tipoDocumento + " - " + nroDocumento +
